@@ -21,5 +21,11 @@ public class AddressBook {
     public static void main(String[] args) {
         System.out.println("Address book");
 
+        AddressBook addressBook = new AddressBook();
+        BuddyInfo homer = new BuddyInfo("Homer", "742 Evergreen Terrace", "555-1234");
+
+        addressBook.addBuddy(homer);
+        addressBook.removeBuddy(homer);
+
     }
 }
