@@ -18,6 +18,9 @@ public class AddressBook {
         buddies.remove(buddy);
     }
 
+    public void MyBranch() {
+    }
+
     public static void main(String[] args) {
         System.out.println("Address book");
 
@@ -26,6 +29,7 @@ public class AddressBook {
 
         addressBook.addBuddy(homer);
         addressBook.removeBuddy(homer);
+
 
     }
 }
